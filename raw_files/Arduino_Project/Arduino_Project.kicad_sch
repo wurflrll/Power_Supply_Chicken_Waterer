@@ -30,7 +30,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "C:/Users/drwur/Documents/Generic_Schematics/solenoid_interface.kicad_sch"
+		(property "Sheetfile" "../Arduino_Chicken_Waterer_Schematics/solenoid_interface.kicad_sch"
 			(at 91.44 137.7446 0)
 			(effects
 				(font
@@ -72,7 +72,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "C:/Users/drwur/Documents/Generic_Schematics/generic_interface.kicad_sch"
+		(property "Sheetfile" "../Arduino_Chicken_Waterer_Schematics/generic_interface.kicad_sch"
 			(at 196.85 166.9546 0)
 			(effects
 				(font
@@ -114,7 +114,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "C:/Users/drwur/Downloads/arduino.kicad_sch"
+		(property "Sheetfile" "../Arduino_Chicken_Waterer_Schematics/arduino.kicad_sch"
 			(at 194.945 86.9446 0)
 			(effects
 				(font

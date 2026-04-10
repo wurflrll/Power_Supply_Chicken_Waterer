@@ -1,0 +1,140 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e9da9d26-6b7d-4f62-8db9-3ae18a3691b2")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 91.44 71.12)
+		(size 73.66 66.04)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2f7dc120-e3f9-4391-a9ac-cea4b37f331a")
+		(property "Sheetname" "Solenoid_Interface"
+			(at 91.44 70.4084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "C:/Users/drwur/Documents/Generic_Schematics/solenoid_interface.kicad_sch"
+			(at 91.44 137.7446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Arduino_Project"
+				(path "/e9da9d26-6b7d-4f62-8db9-3ae18a3691b2"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 196.85 116.84)
+		(size 66.675 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6d4d49d8-596b-440b-bcc1-4716978a20e9")
+		(property "Sheetname" "Generic_Interface"
+			(at 196.85 116.1284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "C:/Users/drwur/Documents/Generic_Schematics/generic_interface.kicad_sch"
+			(at 196.85 166.9546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Arduino_Project"
+				(path "/e9da9d26-6b7d-4f62-8db9-3ae18a3691b2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 194.945 21.59)
+		(size 68.58 64.77)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6ea6257a-007f-4f6e-97e9-f8eed9e61083")
+		(property "Sheetname" "arduino_sheet"
+			(at 194.945 20.8784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "C:/Users/drwur/Downloads/arduino.kicad_sch"
+			(at 194.945 86.9446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Arduino_Project"
+				(path "/e9da9d26-6b7d-4f62-8db9-3ae18a3691b2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

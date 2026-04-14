@@ -2874,7 +2874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e85eba7-3e7d-4b9f-8892-377e5db9c878")
-		(property "Reference" "R?"
+		(property "Reference" "R22"
 			(at 231.14 34.2899 0)
 			(effects
 				(font
@@ -2955,7 +2955,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "16573392-ae82-434b-8a23-197a61c98e3c")
-		(property "Reference" "U?"
+		(property "Reference" "U8"
 			(at 243.84 69.8499 0)
 			(effects
 				(font
@@ -3040,7 +3040,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17524000-7a71-4b35-8275-1a21c2b06cab")
-		(property "Reference" "R?"
+		(property "Reference" "R13"
 			(at 43.18 106.68 90)
 			(effects
 				(font
@@ -3119,7 +3119,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "29bc51a1-ea0a-40f6-bad1-1fa77530c0d7")
-		(property "Reference" "R?"
+		(property "Reference" "R7"
 			(at 167.132 44.704 0)
 			(effects
 				(font
@@ -3194,7 +3194,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2a0b655f-f7af-49c4-8603-a37ce2795ae7")
-		(property "Reference" "R?"
+		(property "Reference" "R20"
 			(at 211.074 25.654 90)
 			(effects
 				(font
@@ -3274,7 +3274,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3354874a-5cb1-4fba-a597-b6f8b4f9d689")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR02"
 			(at 173.99 58.42 0)
 			(effects
 				(font
@@ -3345,7 +3345,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "33ea7ff1-f463-4f79-b279-a822ab462cce")
-		(property "Reference" "R?"
+		(property "Reference" "R16"
 			(at 190.754 51.054 90)
 			(effects
 				(font
@@ -3424,7 +3424,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3772fc0c-d822-4da1-bd67-9d42af4e8232")
-		(property "Reference" "D?"
+		(property "Reference" "D2"
 			(at 52.07 27.432 0)
 			(effects
 				(font
@@ -3515,7 +3515,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3993a791-b8b7-458b-9f7e-43d3df18c8fd")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR047"
 			(at 200.66 90.17 0)
 			(effects
 				(font
@@ -3594,7 +3594,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41eb017c-56d7-4190-a2b8-eb906020d537")
-		(property "Reference" "U?"
+		(property "Reference" "U7"
 			(at 190.5 29.21 0)
 			(effects
 				(font
@@ -3692,7 +3692,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43899eaa-9437-4325-9c4a-c542a43c03de")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR045"
 			(at 147.32 52.07 0)
 			(effects
 				(font
@@ -3770,7 +3770,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48869c63-ce9f-4e49-83b5-ecf00cdcd789")
-		(property "Reference" "R?"
+		(property "Reference" "R23"
 			(at 243.84 34.2899 0)
 			(effects
 				(font
@@ -3851,7 +3851,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "494a9be8-a9da-4239-8a5b-bf36403b02d7")
-		(property "Reference" "D?"
+		(property "Reference" "D1"
 			(at 52.07 18.542 0)
 			(effects
 				(font
@@ -3942,7 +3942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51307551-72d3-4cfa-9547-113556586a8f")
-		(property "Reference" "R?"
+		(property "Reference" "R21"
 			(at 215.9 77.4699 0)
 			(effects
 				(font
@@ -4018,13 +4018,13 @@
 		(lib_id "Amplifier_Operational:NCS20072D")
 		(at 182.88 68.58 0)
 		(mirror x)
-		(unit 1)
+		(unit 2)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "52830f71-da17-4158-83cf-9838f924932f")
-		(property "Reference" "U?"
+		(property "Reference" "U7"
 			(at 182.88 58.42 0)
 			(effects
 				(font
@@ -4121,7 +4121,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5e1a5b70-5342-40bc-ae3e-cfbe9a7feb89")
-		(property "Reference" "R?"
+		(property "Reference" "R19"
 			(at 207.264 44.704 90)
 			(effects
 				(font
@@ -4201,7 +4201,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66b270b6-e178-4eb5-bc8d-26f8bcd17f96")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR046"
 			(at 195.58 29.21 0)
 			(effects
 				(font
@@ -4279,7 +4279,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "67351a99-e2bd-4ea0-a139-c26e5f44fc1b")
-		(property "Reference" "Q?"
+		(property "Reference" "Q2"
 			(at 26.67 111.7599 0)
 			(effects
 				(font
@@ -4363,7 +4363,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6a26682e-da7e-46cd-b996-4b1fb1d8497c")
-		(property "Reference" "R?"
+		(property "Reference" "R10"
 			(at 44.196 19.304 90)
 			(effects
 				(font
@@ -4443,7 +4443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a90e1c6-b5ed-4d60-82da-7deda5b13619")
-		(property "Reference" "R?"
+		(property "Reference" "R15"
 			(at 57.15 151.1299 0)
 			(effects
 				(font
@@ -4525,7 +4525,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "734fd561-bef0-44cd-a42b-34e45ea372b8")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR037"
 			(at 20.32 97.79 0)
 			(effects
 				(font
@@ -4603,7 +4603,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a66a6df-2581-4fc6-8d7f-1f89b141a44d")
-		(property "Reference" "C?"
+		(property "Reference" "C14"
 			(at 137.16 31.7499 0)
 			(effects
 				(font
@@ -4684,7 +4684,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7adc492a-55a1-47ae-a933-4e97542b0420")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR044"
 			(at 147.32 30.48 0)
 			(effects
 				(font
@@ -4761,7 +4761,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7d64573e-720a-4343-92e9-2463f3ca9f63")
-		(property "Reference" "R?"
+		(property "Reference" "R11"
 			(at 44.196 28.194 90)
 			(effects
 				(font
@@ -4840,7 +4840,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "83f1cc60-ccd6-402e-84df-4b8ec9d0ee59")
-		(property "Reference" "Q?"
+		(property "Reference" "Q3"
 			(at 215.9 67.3099 0)
 			(effects
 				(font
@@ -4925,7 +4925,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89b7a5c8-5f0f-4614-a004-635cc86651a3")
-		(property "Reference" "R?"
+		(property "Reference" "R14"
 			(at 55.88 119.3799 0)
 			(effects
 				(font
@@ -5007,7 +5007,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9548459a-dab2-4227-a76b-22c498b883b8")
-		(property "Reference" "Q?"
+		(property "Reference" "Q1"
 			(at 25.4 143.5099 0)
 			(effects
 				(font
@@ -5091,7 +5091,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9e649081-b9fc-4d95-bbe5-8ed55afb77af")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR041"
 			(at 54.61 163.83 0)
 			(effects
 				(font
@@ -5168,7 +5168,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a0cbd9a9-30e9-42bb-a779-d735444c43ee")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR049"
 			(at 217.17 26.67 0)
 			(effects
 				(font
@@ -5245,7 +5245,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b7fc98d6-4687-4613-bbe1-0fbe468583ae")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR039"
 			(at 30.48 127 0)
 			(effects
 				(font
@@ -5323,7 +5323,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9e39e98-0223-415b-b138-13b3b32883a2")
-		(property "Reference" "R?"
+		(property "Reference" "R12"
 			(at 41.91 138.43 90)
 			(effects
 				(font
@@ -5402,7 +5402,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ba0474fb-3cf1-4ab3-b03b-3a76d79e6358")
-		(property "Reference" "R?"
+		(property "Reference" "R17"
 			(at 200.914 25.654 90)
 			(effects
 				(font
@@ -5482,7 +5482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bdebbf7b-7905-4e8f-a886-4bc5bc9db7c2")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR036"
 			(at 19.05 130.81 0)
 			(effects
 				(font
@@ -5560,7 +5560,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c1ce6371-b60f-4c2f-8425-a54eb35293d2")
-		(property "Reference" "Q?"
+		(property "Reference" "Q4"
 			(at 231.14 57.1501 0)
 			(effects
 				(font
@@ -5644,7 +5644,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d2427832-2812-40b7-8b6f-774cc68b5815")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR042"
 			(at 59.69 39.37 0)
 			(effects
 				(font
@@ -5722,7 +5722,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d66cc6df-f71c-4691-a462-3706cc98c757")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR043"
 			(at 133.35 45.72 0)
 			(effects
 				(font
@@ -5799,7 +5799,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d77e6cd6-f782-4ee7-ae2b-2b98796ee5af")
-		(property "Reference" "U?"
+		(property "Reference" "U5"
 			(at 16.51 132.0801 0)
 			(effects
 				(font
@@ -5884,7 +5884,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db02b463-8ce0-42f8-bf80-b10ede4f2958")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR048"
 			(at 213.36 90.17 0)
 			(effects
 				(font
@@ -5961,7 +5961,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e30d26d3-82f9-4c76-b1c5-9eddb763e340")
-		(property "Reference" "U?"
+		(property "Reference" "U6"
 			(at 17.78 99.0601 0)
 			(effects
 				(font
@@ -6046,7 +6046,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ebe7c044-0a3f-4984-8fe5-6d418267fabd")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR051"
 			(at 247.65 68.58 0)
 			(effects
 				(font
@@ -6117,14 +6117,14 @@
 	(symbol
 		(lib_id "Amplifier_Operational:NCS20072D")
 		(at 147.32 36.83 0)
-		(unit 1)
+		(unit 3)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee8d35ce-bdbf-4a96-adea-5c24962782c6")
-		(property "Reference" "U?"
+		(property "Reference" "U7"
 			(at 148.59 35.5599 0)
 			(effects
 				(font
@@ -6223,7 +6223,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f0252f40-ba19-41cb-91fa-145f97d7f767")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR038"
 			(at 29.21 158.75 0)
 			(effects
 				(font
@@ -6302,7 +6302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6e8359d-f9a9-4fbd-9a34-8b2fe2c93df3")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR050"
 			(at 234.95 31.75 0)
 			(effects
 				(font
@@ -6379,7 +6379,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fa02a7f4-3076-4061-aaea-54d08d277e82")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR040"
 			(at 53.34 132.08 0)
 			(effects
 				(font
@@ -6457,7 +6457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe25421d-74c6-4d30-ac67-6fbaaa02d570")
-		(property "Reference" "R?"
+		(property "Reference" "R18"
 			(at 203.2 76.1999 0)
 			(effects
 				(font
